@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+    background: #000;
+    overflow: hidden;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.ui {
+    position: absolute;
+    top: 20px;
+    width: 100%;
+    text-align: center;
+    color: #38bdf8;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.output_canvas {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+}
